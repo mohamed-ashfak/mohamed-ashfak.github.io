@@ -171,18 +171,40 @@ footer{background:rgba(3,13,32,.42);backdrop-filter:blur(12px)}
 .blob{opacity:.30;filter:blur(34px)}
 @media(max-width:640px){.core{width:min(230px,68vw);opacity:.72}.node{width:50px;height:50px;border-radius:16px;font-size:21px;opacity:.82}.node small{font-size:7.5px}.n5,.n7,.n8{display:none}.n1{left:3%;top:12%}.n2{right:3%;top:12%}.n3{left:3%;top:66%}.n4{right:3%;top:66%}.n6{right:38%;bottom:5%}.neuron{opacity:.72}}
 @media(prefers-reduced-motion:reduce){.node,.core .ring,.core b,.neuron .link{animation:none!important}.neuron animateMotion{display:none}}
+
+/* --- Soft-focus pass: more blur, less crude, readable --- */
+.tech-bg{opacity:.60;filter:blur(2.4px) saturate(112%);transform:scale(1.035)}
+.tech-bg::before{filter:blur(64px);opacity:.85}
+.neuron{opacity:.52}
+.neuron .link{stroke:rgba(96,200,250,.20);stroke-width:1;stroke-dasharray:2 10;animation-duration:34s;filter:drop-shadow(0 0 9px rgba(56,189,248,.45))}
+.neuron .link.soft{stroke:rgba(125,211,252,.10)}
+.core{opacity:.66}
+.core .ring{border-color:rgba(96,200,250,.24);box-shadow:0 0 54px rgba(0,174,255,.20),inset 0 0 54px rgba(0,174,255,.10);animation-duration:64s}
+.core .ring::before,.core .ring::after{width:7px;height:7px;opacity:.55;filter:blur(1.5px);box-shadow:0 0 24px #38bdf8}
+.core .r2{animation-duration:48s}.core .r3{border-color:rgba(125,211,252,.30);animation-duration:38s}
+.core b{background:rgba(6,26,56,.34);border-color:rgba(125,211,252,.34);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);text-shadow:0 0 26px rgba(56,189,248,.65);box-shadow:0 0 64px rgba(0,174,255,.26),inset 0 1px 0 rgba(255,255,255,.22);animation-duration:6s}
+@keyframes corePulse{0%,100%{transform:scale(1)}50%{transform:scale(1.018)}}
+.node{opacity:.74;background:rgba(10,36,72,.30);border-color:rgba(125,211,252,.26);box-shadow:0 22px 60px rgba(0,0,0,.30),0 0 42px rgba(0,174,255,.16),inset 0 1px 0 rgba(255,255,255,.20);backdrop-filter:blur(22px) saturate(145%);-webkit-backdrop-filter:blur(22px) saturate(145%);font-size:24px;filter:saturate(.82);animation-duration:12s}
+.node small{color:rgba(186,230,253,.82)}
+@keyframes nodeFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.file-dot{opacity:.78;filter:blur(.7px) drop-shadow(0 0 10px rgba(56,189,248,.85))}
+.card,.skill,.panel,.proof figure,.step,.term{background:rgba(5,17,38,.70);backdrop-filter:blur(24px) saturate(150%);-webkit-backdrop-filter:blur(24px) saturate(150%)}
+nav{background:rgba(3,13,32,.72);backdrop-filter:blur(24px) saturate(150%);-webkit-backdrop-filter:blur(24px) saturate(150%)}
+.hero .lead,.hero .role{text-shadow:0 2px 18px rgba(2,7,19,.85)}
+.blob{opacity:.20;filter:blur(52px)}
+@media(max-width:640px){.tech-bg{opacity:.46;filter:blur(2.8px) saturate(110%)}.core{opacity:.52}.node{opacity:.62}}
 </style></head><body>
 <div id="progress"></div><div id="glow"></div><div class="tech-bg" aria-hidden="true"><svg class="neuron" viewBox="0 0 1000 700" preserveAspectRatio="none">
 <path id="p1" class="link" d="M110 130 C300 210 390 270 500 322"/><path id="p2" class="link" d="M890 130 C700 210 610 270 500 322"/>
 <path id="p3" class="link" d="M120 470 C300 430 400 380 500 322"/><path id="p4" class="link" d="M880 470 C700 430 600 380 500 322"/>
 <path id="p5" class="link soft" d="M310 80 C390 180 450 250 500 322"/><path id="p6" class="link soft" d="M690 620 C620 520 560 420 500 322"/>
 <path id="p7" class="link soft" d="M110 130 C350 40 650 40 890 130"/><path id="p8" class="link soft" d="M120 470 C350 650 650 650 880 470"/>
-<circle class="file-dot" r="6"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
-<circle class="file-dot" r="5"><animateMotion dur="9s" begin="-3s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
-<circle class="file-dot" r="6"><animateMotion dur="8s" begin="-5s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
-<circle class="file-dot" r="5"><animateMotion dur="10s" begin="-2s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
-<circle class="file-dot" r="4"><animateMotion dur="11s" begin="-6s" repeatCount="indefinite"><mpath href="#p7"/></animateMotion></circle>
-<circle class="file-dot" r="4"><animateMotion dur="12s" begin="-4s" repeatCount="indefinite"><mpath href="#p8"/></animateMotion></circle>
+<circle class="file-dot" r="6"><animateMotion dur="13s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+<circle class="file-dot" r="5"><animateMotion dur="16s" begin="-3s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+<circle class="file-dot" r="6"><animateMotion dur="15s" begin="-5s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+<circle class="file-dot" r="5"><animateMotion dur="18s" begin="-2s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+<circle class="file-dot" r="4"><animateMotion dur="20s" begin="-6s" repeatCount="indefinite"><mpath href="#p7"/></animateMotion></circle>
+<circle class="file-dot" r="4"><animateMotion dur="22s" begin="-4s" repeatCount="indefinite"><mpath href="#p8"/></animateMotion></circle>
 </svg><div class="core"><span class="ring"></span><span class="ring r2"></span><span class="ring r3"></span><b>DEVOPS</b></div>
 <div class="node n1">🖥️<small>Server</small></div><div class="node n2">☁️<small>Cloud</small></div><div class="node n3">🌐<small>Nginx</small></div><div class="node n4">⎈<small>Pods</small></div><div class="node n5">🐳<small>Docker</small></div><div class="node n6">📦<small>Container</small></div><div class="node n7">🐧<small>Linux</small></div><div class="node n8">⚙️<small>CI/CD</small></div></div>
 <nav><div class="wrap"><a class="logo" href="#"><span class="mark">&gt;_</span> Mohamed Ashfak</a>
