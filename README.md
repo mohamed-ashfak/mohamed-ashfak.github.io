@@ -1,5 +1,9 @@
 # Mohamed Ashfak — Portfolio Website
 
+## Architecture
+
+[![mohamed-ashfak.github.io architecture diagram](https://gitdiagram.com/mohamed-ashfak/mohamed-ashfak.github.io/diagram.png)](https://gitdiagram.com/mohamed-ashfak/mohamed-ashfak.github.io)
+
 Stunning personal portfolio for Mohamed Ashfak, Junior DevOps Engineer (Linux, AWS, Docker, CI/CD), Sharjah UAE.
 
 Live site: https://mohamed-ashfak.github.io/
